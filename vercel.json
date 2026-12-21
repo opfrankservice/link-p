@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/pagos/en-linea/portafolio/comprobantes/2026/12/21/transaccion-155210637/aprobada/detalle-completo-del-comprobante-de-pago",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/acceso/verificado/comprobante-final-2026-12-21-155210637-mastercard-555825-0284",
+      "destination": "/index.html"
+    }
+  ]
+}
